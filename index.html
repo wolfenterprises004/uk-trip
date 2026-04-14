@@ -15,6 +15,10 @@
     --oxford: #F39C12; --oxford-bg: #FEF5E7;
     --maryland: #8D6E63; --maryland-bg: #F5F0ED;
     --transit: #95A5A6; --transit-bg: #F2F3F4;
+    --peaks: #2ECC71; --peaks-bg: #EAFAF1;
+    --cotswolds: #D4AC0D; --cotswolds-bg: #FEF9E7;
+    --bath: #AF7AC5; --bath-bg: #F4ECF7;
+    --cardiff: #CB4335; --cardiff-bg: #FDEDEC;
     --bg: #0F1117; --surface: #1A1D27; --surface2: #242836;
     --text: #E8E9ED; --text2: #9DA3B4; --border: #2E3344;
     --accent: #6C8EEF;
@@ -98,6 +102,9 @@
   .loc-edin { background: var(--edin); } .loc-oxford { background: var(--oxford); }
   .loc-tenerife { background: var(--tenerife); } .loc-maryland { background: var(--maryland); }
   .loc-transit { background: var(--transit); }
+  .loc-peaks { background: var(--peaks); } .loc-cotswolds { background: var(--cotswolds); }
+  .loc-bath { background: var(--bath); } .loc-cardiff { background: var(--cardiff); }
+  .act-booked { background: #27AE6022; color: #27AE60; font-size: 10px; font-weight: 700; padding: 1px 6px; border-radius: 3px; display: inline-block; margin-left: 6px; }
 
   /* MOBILE */
   @media (max-width: 600px) {
@@ -135,13 +142,13 @@
 <!-- OVERVIEW -->
 <div class="view active" id="overview">
   <div class="trip-header">
-    <h2>April 8 - 26, 2026</h2>
-    <div class="route">Los Angeles &rarr; Birmingham &rarr; Liverpool &rarr; Edinburgh &rarr; London &rarr; Oxford &rarr; Maryland &rarr; Miami</div>
+    <h2>April 8 - 27, 2026</h2>
+    <div class="route">Los Angeles &rarr; Birmingham &rarr; Peak District &rarr; Cotswolds &rarr; London &rarr; Oxford &rarr; Bath &rarr; Bristol &rarr; Stonehenge &rarr; Cardiff &rarr; Maryland &rarr; Miami</div>
   </div>
   <div class="trip-stats">
     <div class="stat"><div class="num">20</div><div class="label">Days</div></div>
-    <div class="stat"><div class="num">7</div><div class="label">Cities</div></div>
-    <div class="stat"><div class="num">1</div><div class="label">Match</div></div>
+    <div class="stat"><div class="num">10</div><div class="label">Cities</div></div>
+    <div class="stat"><div class="num">2</div><div class="label">Matches</div></div>
     <div class="stat"><div class="num" id="booked-count">4</div><div class="label">Booked</div></div>
     <div class="stat"><div class="num" id="todo-count">18</div><div class="label">To Book</div></div>
   </div>
@@ -191,17 +198,25 @@
       </ul>
     </div>
     <div class="ref-card">
+      <h3>Car Rental</h3>
+      <ul>
+        <li><strong>Apr 15-16</strong> Rental car for Peak District + Cotswolds &mdash; <span>NEED TO BOOK</span></li>
+        <li>Return car Birmingham evening Apr 16 before Villa match</li>
+      </ul>
+    </div>
+    <div class="ref-card">
       <h3>Lodging</h3>
       <ul>
         <li><strong>Apr 9-16</strong> Birmingham &mdash; Rohan's place</li>
-        <li><strong>Apr 17-19</strong> London &mdash; Westin London City (Fri-Sun)</li>
-        <li><strong>Apr 19-23</strong> Oxford &mdash; Dad's place</li>
+        <li><strong>Apr 17-18</strong> London &mdash; Westin London City (Fri-Sat)</li>
+        <li><strong>Apr 19-22</strong> Oxford &mdash; Dad's place (Sun-Wed)</li>
         <li><strong>Apr 23-26</strong> Maryland &mdash; GCL/GMA</li>
       </ul>
     </div>
     <div class="ref-card">
       <h3>Football</h3>
       <ul>
+        <li><strong>Apr 16 (Thu)</strong> Aston Villa vs Bologna &mdash; Europa League QF 2nd Leg, Villa Park <span>(NEED TICKETS)</span></li>
         <li><strong>Apr 18 (Sat)</strong> Brighton @ Tottenham &mdash; Spurs Stadium <span>BOOKED</span></li>
       </ul>
     </div>
@@ -209,30 +224,30 @@
       <h3>Key People</h3>
       <ul>
         <li><strong>Rohan</strong> &mdash; Birmingham host (Days 1-8)</li>
-        <li><strong>Dad</strong> &mdash; Oxford host (Days 11-15, Sun-Thu)</li>
-        <li><strong>Evan</strong> &mdash; Arrives London ~10am Apr 17</li>
+        <li><strong>Dad</strong> &mdash; London (Day 9-10), Oxford host (Days 11-14)</li>
         <li><strong>Apr 25</strong> &mdash; Sarah's Wedding (Maryland)</li>
       </ul>
     </div>
     <div class="ref-card">
       <h3>Transit Times</h3>
       <ul>
-        <li><strong>Brum &rarr; Liverpool</strong> &mdash; 1h 45m train (~&pound;20)</li>
-        <li><strong>Brum &rarr; Edinburgh</strong> &mdash; 4h 15m train (~&pound;40-70)</li>
-        <li><strong>Oxford &rarr; Cotswolds</strong> &mdash; 30-45 min drive</li>
+        <li><strong>Brum &rarr; Peak District</strong> &mdash; 1h 30m drive</li>
+        <li><strong>Brum &rarr; Cotswolds</strong> &mdash; 1h drive via M42/A44</li>
+        <li><strong>Brum &rarr; London</strong> &mdash; 1h 20m Avanti to Euston</li>
         <li><strong>Oxford &rarr; Bath</strong> &mdash; 1h 15m train (~&pound;20)</li>
-        <li><strong>Oxford &rarr; Blenheim</strong> &mdash; 20 min drive/bus</li>
-        <li><strong>Oxford &rarr; Stonehenge</strong> &mdash; 1h 30m drive</li>
+        <li><strong>Bath &rarr; Bristol</strong> &mdash; 15 min train</li>
+        <li><strong>Oxford &rarr; Salisbury</strong> &mdash; 1h 20m train</li>
+        <li><strong>Oxford &rarr; Cardiff</strong> &mdash; 2h train</li>
         <li><strong>Oxford &rarr; Heathrow</strong> &mdash; 1h 15m bus (The Airline)</li>
       </ul>
     </div>
     <div class="ref-card">
       <h3>Trip Phases</h3>
       <ul>
-        <li><strong>Phase 1 (Apr 9-12)</strong> &mdash; Chill in Brum with Rohan. Go with the flow</li>
-        <li><strong>Phase 2 (Apr 13-16)</strong> &mdash; Liverpool day trip, Edinburgh overnight (2 nights), farewell Brum</li>
+        <li><strong>Phase 1 (Apr 9-13)</strong> &mdash; Chill in Brum with Rohan. Go with the flow + Manchester day trip</li>
+        <li><strong>Phase 2 (Apr 14-16)</strong> &mdash; Birmingham sights, Peak District hike, Cotswolds + Villa match</li>
         <li><strong>Phase 3 (Apr 17-18)</strong> &mdash; London tourist highlights + Spurs match with Dad</li>
-        <li><strong>Phase 4 (Apr 19-22)</strong> &mdash; Oxford base with Dad: colleges, Cotswolds, Bath</li>
+        <li><strong>Phase 4 (Apr 19-22)</strong> &mdash; Oxford base with Dad: colleges, Bath, Bristol, Stonehenge, Cardiff</li>
         <li><strong>Phase 5 (Apr 23-27)</strong> &mdash; Fly to Maryland, wedding, then Miami work trip</li>
       </ul>
     </div>
@@ -303,132 +318,139 @@ const DAYS = [
       { time: "10:00pm", icon: "\uD83D\uDE86", name: "Train Manchester > Birmingham", note: "", dur: "1h 45m", cost: "\u00A320" },
     ]
   },
+  // ===== PHASE 2: BIRMINGHAM SOLO + PEAK DISTRICT (Apr 14-16) =====
   {
-    day: 6, date: "Tue 14 Apr", weekday: "Tuesday", location: "Brum > Edinburgh", locClass: "edin", lodging: "Edinburgh hotel",
+    day: 6, date: "Tue 14 Apr", weekday: "Tuesday", location: "Birmingham Arrival", locClass: "bham", lodging: "Rohan's",
     activities: [
-      { time: "8:00am", icon: "\uD83D\uDE86", name: "Train Birmingham > Edinburgh Waverley", note: "CrossCountry or Avanti. ~4h 15m. Book in advance for best price", dur: "4h 15m", cost: "\u00A340-70" },
-      { time: "12:30pm", icon: "\uD83C\uDFE8", name: "Check in / drop bags at hotel", note: "Royal Mile or Old Town area. Book a 2-night stay", dur: "30m", cost: "" },
-      { time: "1:00pm", icon: "\uD83C\uDF7D", name: "Lunch on the Royal Mile", note: "Plenty of pubs and cafes. Try a Scottish meat pie or cullen skink (smoked haddock soup)", dur: "1h", cost: "\u00A315" },
-      { time: "2:30pm", icon: "\uD83C\uDFF0", name: "Edinburgh Castle (interior tour)", note: "Perched on a volcanic rock. Crown Jewels, Stone of Destiny, stunning city views", dur: "2h", cost: "\u00A320" },
-      { time: "5:00pm", icon: "\uD83D\uDEB6", name: "Walk the Royal Mile - Castle to Holyrood", note: "Heart of Old Town. Closes, wynds, medieval tenements. Stop at St Giles' Cathedral (free)", dur: "1h 30m", cost: "\u00A30" },
-      { time: "7:00pm", icon: "\uD83E\uDD43", name: "Scotch whisky tasting", note: "The Scotch Whisky Experience (Royal Mile) or a proper whisky bar like The Bow Bar", dur: "1h 30m", cost: "\u00A325" },
-      { time: "9:00pm", icon: "\uD83C\uDF7D", name: "Dinner - The Witchery by the Castle", note: "Edinburgh's most atmospheric restaurant. Right at the Castle gates. Book ahead", dur: "2h", cost: "\u00A360" },
+      { time: "1:00pm", icon: "\uD83C\uDFDA", name: "Sarehole Mill", note: "Tolkien's childhood haunt, real-life inspiration for The Shire. 30-45 min visit, closes 4pm", dur: "45m", cost: "\u00A35" },
+      { time: "2:00pm", icon: "\uD83D\uDD75", name: "Self-guided Peaky Blinders walk", note: "The Old Crown, Rainbow Pub, Garrison Lane. Real 1920s gang history", dur: "45m", cost: "\u00A30" },
+      { time: "3:00pm", icon: "\uD83C\uDFD9", name: "Canal walk: Brindleyplace \u2192 Gas Street Basin", note: "Pint at The Old Joint Stock (converted Victorian bank) or The Wellington (best real ales in Birmingham)", dur: "2h", cost: "\u00A310" },
+      { time: "6:30pm", icon: "\uD83C\uDF5B", name: "Balti Triangle dinner", note: "Al Frash or Shabab's, Ladypool Road. Birmingham's signature dish", dur: "1h 30m", cost: "\u00A320" },
+      { time: "8:30pm", icon: "\uD83D\uDE34", name: "Early night", note: "Recover from travel", dur: "", cost: "" },
     ]
   },
   {
-    day: 7, date: "Wed 15 Apr", weekday: "Wednesday", location: "Edinburgh (full day)", locClass: "edin", lodging: "Edinburgh hotel",
+    day: 7, date: "Wed 15 Apr", weekday: "Wednesday", location: "Peak District (car day)", locClass: "peaks", lodging: "Rohan's",
     activities: [
-      { time: "8:00am", icon: "\uD83E\uDD7E", name: "Arthur's Seat hike - extinct volcano", note: "251m summit right in the city. 45 min up, best views of Edinburgh. Go early for sunrise crowd-free", dur: "1h 45m", cost: "\u00A30" },
-      { time: "10:00am", icon: "\uD83C\uDF73", name: "Scottish breakfast at a local cafe", note: "Haggis, black pudding, tattie scone - the full Scottish", dur: "45m", cost: "\u00A312" },
-      { time: "11:00am", icon: "\uD83C\uDFF0", name: "Holyrood Palace - Queen's Scottish residence", note: "Mary Queen of Scots lived here. Stunning grounds + ruined abbey", dur: "1h 30m", cost: "\u00A320" },
-      { time: "1:00pm", icon: "\uD83C\uDFDB", name: "Scottish National Museum (free)", note: "Chambers Street. Everything from dinosaurs to Scottish history. Grand Victorian building", dur: "1h 30m", cost: "\u00A30" },
-      { time: "2:45pm", icon: "\uD83C\uDF7D", name: "Lunch - Victoria Street / Grassmarket", note: "Victoria Street = the street that inspired Diagon Alley. Grassmarket = pubs and character", dur: "1h", cost: "\u00A318" },
-      { time: "4:00pm", icon: "\uD83D\uDEB6", name: "Dean Village + Water of Leith walk", note: "Hidden gem. Picturesque former milling village 10 min from city centre. Feels like a fairy tale", dur: "1h", cost: "\u00A30" },
-      { time: "5:30pm", icon: "\uD83D\uDEB6", name: "New Town - Georgian architecture + Calton Hill views", note: "Calton Hill = mini Acropolis. Best panoramic views of the whole city. Quick 10 min climb", dur: "1h", cost: "\u00A30" },
-      { time: "7:00pm", icon: "\uD83C\uDF7A", name: "Grassmarket pub crawl", note: "Historic square with great pubs. The Last Drop, Greyfriars Bobby's Bar, White Hart Inn", dur: "1h 30m", cost: "\u00A325" },
-      { time: "9:00pm", icon: "\uD83C\uDF7D", name: "Dinner - Ondine (seafood) or Timberyard (tasting menu)", note: "Ondine = best seafood in Edinburgh. Timberyard = Michelin-starred, incredible tasting menu", dur: "2h", cost: "\u00A365" },
+      { time: "9:00am", icon: "\uD83D\uDE97", name: "Drive to Peak District via M42/A38", note: "~1hr 30 to Mam Nick car park, postcode S33 8WA", dur: "1h 30m", cost: "" },
+      { time: "10:30am", icon: "\uD83E\uDD7E", name: "Mam Tor Great Ridge walk", note: "6 miles, 3-3.5hrs. Summit at 517m with Hope Valley panorama, Iron Age hillfort remains, ridge walk to Hollins Cross, descend into Castleton", dur: "3h 30m", cost: "\u00A30" },
+      { time: "1:30pm", icon: "\uD83C\uDF7A", name: "Lunch at Bulls Head, Castleton", note: "Real ales, classic pub grub", dur: "1h", cost: "\u00A320" },
+      { time: "2:30pm", icon: "\uD83D\uDE97", name: "Drive back toward Birmingham to pick up Rohan", note: "~1hr 15", dur: "1h 15m", cost: "" },
+      { time: "3:45pm", icon: "\uD83E\uDD1D", name: "Pick up Rohan", note: "Drive to Dovedale (~1hr) for golden hour valley walk \u2014 stepping stones across River Dove, limestone cliffs, optional Thorpe Cloud summit. Sunset ~8:10pm. OR chill evening in Birmingham", dur: "3h", cost: "" },
+      { time: "7:00pm", icon: "\uD83C\uDF7D", name: "Dinner", note: "Cheshire Cheese Inn, Hope Valley (if Dovedale) or pub in Birmingham", dur: "1h 30m", cost: "\u00A330" },
+      { time: "9:00pm", icon: "\uD83D\uDE97", name: "Back to Birmingham", note: "", dur: "1h", cost: "" },
     ]
   },
   {
-    day: 8, date: "Thu 16 Apr", weekday: "Thursday", location: "Edinburgh > Brum farewell", locClass: "bham", lodging: "Rohan's",
+    day: 8, date: "Thu 16 Apr", weekday: "Thursday", location: "Cotswolds + Villa vs Bologna", locClass: "cotswolds", lodging: "Rohan's",
     activities: [
-      { time: "9:00am", icon: "\uD83C\uDF73", name: "Last Edinburgh morning - Stockbridge neighbourhood", note: "Charming village feel within the city. Sunday-style market vibes, great coffee", dur: "1h", cost: "\u00A310" },
-      { time: "10:30am", icon: "\uD83D\uDE86", name: "Train Edinburgh > Birmingham", note: "~4h 15m. Scenic route through English countryside", dur: "4h 15m", cost: "\u00A340-70" },
-      { time: "3:00pm", icon: "\uD83C\uDFE0", name: "Arrive Brum, drop bags at Rohan's", note: "Quick rest before farewell evening", dur: "1h", cost: "" },
-      { time: "4:30pm", icon: "\uD83D\uDEB6", name: "Last Birmingham wander - catch anything you missed", note: "Jewellery Quarter, Back to Backs, Bullring, canal walk", dur: "2h", cost: "" },
-      { time: "7:00pm", icon: "\uD83C\uDF7D", name: "Farewell dinner - Carters of Moseley (2 Michelin stars)", note: "BOOK NOW - Birmingham's best restaurant. Worth the trip alone", dur: "2h 30m", cost: "\u00A3100+" },
-      { time: "9:30pm", icon: "\uD83C\uDF78", name: "Farewell drinks with Rohan - Mailbox rooftop bars", note: "Great views over the canal network at night", dur: "1h+", cost: "\u00A320" },
+      { time: "9:30am", icon: "\uD83D\uDE34", name: "Sleep in after yesterday's big day", note: "", dur: "", cost: "" },
+      { time: "10:00am", icon: "\uD83D\uDE97", name: "Drive to Cotswolds", note: "~1hr via M42/A44", dur: "1h", cost: "" },
+      { time: "11:00am", icon: "\uD83C\uDFD8", name: "Chipping Campden", note: "Honey-stone High Street, wander, country pub lunch", dur: "1h 30m", cost: "\u00A320" },
+      { time: "1:00pm", icon: "\uD83D\uDDFC", name: "Broadway", note: "Classic Cotswolds village + Broadway Tower viewpoint", dur: "1h", cost: "\u00A38" },
+      { time: "2:00pm", icon: "\uD83D\uDECD", name: "Stow-on-the-Wold", note: "Market square, antique shops, cozy pubs", dur: "1h 30m", cost: "" },
+      { time: "3:30pm", icon: "\uD83D\uDE97", name: "Drive back to Birmingham", note: "~1hr 15", dur: "1h 15m", cost: "" },
+      { time: "5:00pm", icon: "\uD83D\uDE97", name: "Return rental car, freshen up", note: "", dur: "1h 30m", cost: "" },
+      { time: "7:00pm", icon: "\uD83C\uDF7A", name: "Pre-match pub", note: "Aston Tavern or The Witton Arms near Villa Park", dur: "1h", cost: "\u00A315" },
+      { time: "8:00pm", icon: "\u26BD", name: "Aston Villa vs Bologna \u2014 Europa League QF 2nd Leg", note: "Villa Park. Villa lead 3-1 from first leg", dur: "2h", cost: "" },
+      { time: "10:15pm", icon: "\uD83C\uDF89", name: "Post-match", note: "", dur: "", cost: "" },
     ]
   },
   // ===== PHASE 3: LONDON WITH DAD (Apr 17-18) =====
   {
-    day: 9, date: "Fri 17 Apr", weekday: "Friday", location: "London w/ Dad", locClass: "london", lodging: "Westin London City",
+    day: 9, date: "Fri 17 Apr", weekday: "Friday", location: "Brum \u2192 London w/ Dad", locClass: "london", lodging: "Westin London City",
     activities: [
       { time: "8:30am", icon: "\uD83C\uDF73", name: "Quick breakfast at Rohan's + goodbye", note: "", dur: "", cost: "" },
-      { time: "9:00am", icon: "\uD83D\uDE86", name: "Train Birmingham > London", note: "~2h 30m", dur: "2h 30m", cost: "\u00A330" },
-      { time: "11:30am", icon: "\uD83C\uDFE8", name: "Check in / drop bags - meet Dad (arrives ~10am)", note: "Westin London City", dur: "30m", cost: "" },
-      { time: "12:00pm", icon: "\uD83C\uDF5E", name: "Borough Market", note: "London's oldest food market (est. 1756). Go hungry", dur: "1h", cost: "\u00A320" },
-      { time: "1:30pm", icon: "\uD83C\uDF09", name: "Tower Bridge - walk across + glass floor", note: "Glass floor walkway is exhilarating", dur: "45m", cost: "\u00A315" },
-      { time: "2:30pm", icon: "\uD83C\uDFF0", name: "Tower of London - Crown Jewels + Yeoman tour", note: "Book online to skip queues. 1000 years of history", dur: "2h 30m", cost: "\u00A340" },
-      { time: "6:00pm", icon: "\uD83D\uDEB6", name: "South Bank walk", note: "Best riverside walk in London - Thames views, street performers", dur: "1h", cost: "\u00A30" },
-      { time: "8:00pm", icon: "\uD83C\uDFA1", name: "London Eye - 30 min rotation", note: "Book online. 25 mile views. Best at dusk", dur: "45m", cost: "\u00A330" },
-      { time: "9:00pm", icon: "\uD83D\uDD70", name: "Big Ben + Houses of Parliament", note: "Most photographed landmark in the UK - stunning lit up at night", dur: "30m", cost: "\u00A30" },
+      { time: "9:00am", icon: "\uD83D\uDE82", name: "Train Birmingham \u2192 London", note: "~1hr 20 Avanti to Euston, or ~2hr 30 slower route", dur: "1h 20m", cost: "\u00A330" },
+      { time: "11:30am", icon: "\uD83C\uDFE8", name: "Check in / drop bags at Westin London City. Meet Dad (arrives ~10am)", note: "", dur: "30m", cost: "" },
+      { time: "12:00pm", icon: "\uD83C\uDF7D", name: "Borough Market", note: "London's oldest food market (est. 1756). Go hungry", dur: "1h", cost: "\u00A320" },
+      { time: "1:30pm", icon: "\uD83C\uDF09", name: "Tower Bridge", note: "Walk across + glass floor walkway", dur: "45m", cost: "\u00A315" },
+      { time: "2:30pm", icon: "\uD83C\uDFF0", name: "Tower of London", note: "Crown Jewels + Yeoman tour. Book online to skip queues. 1000 years of history", dur: "2h 30m", cost: "\u00A340" },
+      { time: "5:30pm", icon: "\uD83D\uDEB6", name: "South Bank walk", note: "Best riverside walk in London. Thames views, street performers", dur: "1h 30m", cost: "\u00A30" },
+      { time: "7:30pm", icon: "\uD83D\uDD70", name: "Big Ben + Houses of Parliament", note: "Stunning lit up at dusk", dur: "30m", cost: "\u00A30" },
+      { time: "8:30pm", icon: "\uD83C\uDFB7", name: "Dinner in Soho, or Ronnie Scott's Jazz Club", note: "Book ahead: ronniescotts.co.uk", dur: "2h", cost: "\u00A360" },
     ]
   },
   {
     day: 10, date: "Sat 18 Apr", weekday: "Saturday", location: "London + Spurs", locClass: "london", lodging: "Westin London City",
     activities: [
-      { time: "8:00am", icon: "\uD83C\uDF33", name: "St James's Park", note: "Pelicans, lake views, gorgeous flower beds", dur: "45m", cost: "\u00A30" },
+      { time: "8:00am", icon: "\uD83E\uDDA9", name: "St James's Park", note: "Pelicans, lake views, gorgeous flower beds", dur: "45m", cost: "\u00A30" },
       { time: "9:00am", icon: "\u26EA", name: "Westminster Abbey", note: "Coronation church since 1066", dur: "1h", cost: "\u00A340" },
-      { time: "10:00am", icon: "\uD83D\uDC51", name: "Buckingham Palace + Changing of the Guard", note: "Guard change at 11am - arrive early for a good spot", dur: "1h 30m", cost: "\u00A30" },
+      { time: "10:00am", icon: "\uD83D\uDC51", name: "Buckingham Palace + Changing of the Guard", note: "Guard change at 11am, arrive early for a good spot", dur: "1h 30m", cost: "\u00A30" },
       { time: "11:45am", icon: "\uD83D\uDECD", name: "Tottenham Store - Trafalgar Square", note: "", dur: "30m", cost: "\u00A350" },
-      { time: "12:15pm", icon: "\uD83D\uDE87", name: "Tube to White Hart Lane", note: "District line then Overground", dur: "50m", cost: "\u00A35" },
-      { time: "1:00pm", icon: "\uD83C\uDF7A", name: "Pre-match at The Bill Nicholson pub", note: "Spurs' most legendary matchday pub", dur: "1h", cost: "\u00A325" },
-      { time: "3:00pm", icon: "\u26BD", name: "Brighton vs Tottenham - Premier League", note: "BOOKED. Tottenham Hotspur Stadium", dur: "2h", cost: "\u00A3200" },
-      { time: "7:00pm", icon: "\uD83D\uDE87", name: "Tube back to West End", note: "", dur: "40m", cost: "\u00A35" },
-      { time: "8:00pm", icon: "\uD83C\uDFAD", name: "Covent Garden Piazza - street performers", note: "Always lively on Saturday evenings", dur: "45m", cost: "\u00A310" },
-      { time: "9:00pm", icon: "\uD83C\uDF5B", name: "Dishoom Covent Garden", note: "Bombay cafe-style. Black dal & house chai. Queue or book", dur: "1h 30m", cost: "\u00A340" },
+      { time: "12:15pm", icon: "\uD83C\uDF7D", name: "Lunch in Soho or Borough Market", note: "", dur: "45m", cost: "\u00A320" },
+      { time: "1:00pm", icon: "\uD83C\uDFDB", name: "British Museum", note: "Free. Rosetta Stone, Parthenon Marbles, Egyptian galleries (1-2hrs)", dur: "2h", cost: "\u00A30" },
+      { time: "3:00pm", icon: "\uD83D\uDE87", name: "Tube to White Hart Lane", note: "~30 min", dur: "30m", cost: "\u00A35" },
+      { time: "3:30pm", icon: "\uD83C\uDF7A", name: "Pre-match at The Bill Nicholson pub or Bricklayers Arms", note: "Spurs' legendary matchday pubs", dur: "2h", cost: "\u00A325" },
+      { time: "5:30pm", icon: "\u26BD", name: "Brighton vs Tottenham \u2014 Premier League", note: "BOOKED. Tottenham Hotspur Stadium. Spurs fighting relegation \u2014 atmosphere will be electric", dur: "2h", cost: "\u00A3200" },
+      { time: "7:45pm", icon: "\uD83D\uDE87", name: "Tube back to West End", note: "", dur: "40m", cost: "\u00A35" },
+      { time: "8:30pm", icon: "\uD83C\uDFAD", name: "Covent Garden Piazza", note: "Street performers, always lively on Saturday evenings", dur: "45m", cost: "\u00A30" },
+      { time: "9:15pm", icon: "\uD83C\uDF5B", name: "Dishoom Covent Garden", note: "Bombay caf\u00E9-style. Black dal & house chai. Book ahead or queue", dur: "1h 30m", cost: "\u00A340" },
     ]
   },
   // ===== PHASE 4: OXFORD BASE WITH DAD (Apr 19-22) =====
   {
-    day: 11, date: "Sun 19 Apr", weekday: "Sunday", location: "London > Oxford", locClass: "oxford", lodging: "Dad's (Oxford)",
+    day: 11, date: "Sun 19 Apr", weekday: "Sunday", location: "London \u2192 Oxford", locClass: "oxford", lodging: "Dad's (Oxford)",
     activities: [
-      { time: "9:00am", icon: "\uD83C\uDFDB", name: "British Museum - Rosetta Stone, Elgin Marbles", note: "Free. One of the greatest museums in the world. Go early", dur: "2h 30m", cost: "\u00A30" },
-      { time: "11:45am", icon: "\uD83C\uDF5E", name: "Brunch near Bloomsbury", note: "", dur: "45m", cost: "\u00A320" },
-      { time: "1:00pm", icon: "\uD83C\uDFDB", name: "Tate Modern - Turbine Hall", note: "Free. Massive installation art in a converted power station", dur: "1h", cost: "\u00A30" },
-      { time: "2:30pm", icon: "\uD83D\uDEB6", name: "Quick South Bank / Carnaby Street browse", note: "Last London wander before heading to Oxford", dur: "1h", cost: "\u00A30" },
-      { time: "4:00pm", icon: "\uD83D\uDE86", name: "Train London Paddington > Oxford", note: "~1h. Check out of Westin first or leave bags", dur: "1h", cost: "\u00A315" },
-      { time: "5:30pm", icon: "\uD83C\uDFE0", name: "Arrive Oxford, settle in with Dad", note: "", dur: "", cost: "" },
-      { time: "7:00pm", icon: "\uD83C\uDF7D", name: "Dinner with Dad - The Eagle and Child", note: "Tolkien & C.S. Lewis's regular pub. Classic Oxford. Great Sunday roast", dur: "2h", cost: "\u00A335" },
+      { time: "9:00am", icon: "\uD83E\uDD50", name: "Breakfast with Dad / anything missed in London", note: "", dur: "1h 30m", cost: "\u00A320" },
+      { time: "11:00am", icon: "\uD83C\uDF7A", name: "Walk Fleet Street \u2192 Ye Olde Cheshire Cheese", note: "Est. 1667, historic pub", dur: "1h", cost: "\u00A310" },
+      { time: "12:30pm", icon: "\uD83D\uDE82", name: "Train London Paddington \u2192 Oxford", note: "~1hr", dur: "1h", cost: "\u00A315" },
+      { time: "1:30pm", icon: "\uD83C\uDFE8", name: "Arrive Oxford, drop bags", note: "", dur: "30m", cost: "" },
+      { time: "2:00pm", icon: "\uD83C\uDFDB", name: "Walk the colleges", note: "Christ Church (Harry Potter dining hall), Radcliffe Camera, Bodleian Library", dur: "2h", cost: "\u00A310" },
+      { time: "4:00pm", icon: "\uD83D\uDEA3", name: "Punting on the River Cherwell", note: "Hire at Magdalen Bridge, ~\u00A325/hr", dur: "1h", cost: "\u00A325" },
+      { time: "5:30pm", icon: "\uD83D\uDED2", name: "Wander covered market + Blackwell's bookshop", note: "", dur: "1h", cost: "" },
+      { time: "6:30pm", icon: "\uD83C\uDF7D", name: "Dinner at The Eagle and Child", note: "Tolkien & C.S. Lewis used to drink here", dur: "1h 30m", cost: "\u00A335" },
+      { time: "8:30pm", icon: "\uD83C\uDF7A", name: "Drinks at The Turf Tavern", note: "Hidden courtyard pub, one of England's best", dur: "1h+", cost: "\u00A312" },
     ]
   },
   {
-    day: 12, date: "Mon 20 Apr", weekday: "Monday", location: "Oxford", locClass: "oxford", lodging: "Dad's (Oxford)",
+    day: 12, date: "Mon 20 Apr", weekday: "Monday", location: "Bath + Bristol day trip", locClass: "bath", lodging: "Dad's (Oxford)",
     activities: [
-      { time: "9:30am", icon: "\uD83C\uDFDB", name: "Christ Church College", note: "Harry Potter dining hall. Most famous Oxford college. Beautiful grounds", dur: "1h 30m", cost: "\u00A310" },
-      { time: "11:00am", icon: "\uD83C\uDFDB", name: "Radcliffe Camera + Bodleian Library", note: "Most photographed building in Oxford. Bodleian tour highly recommended", dur: "1h", cost: "\u00A310" },
-      { time: "12:30pm", icon: "\uD83C\uDF7D", name: "Lunch - Oxford Covered Market", note: "Historic covered market in the heart of the city. Great for grazing", dur: "1h", cost: "\u00A315" },
-      { time: "2:00pm", icon: "\uD83D\uDEB6", name: "Walk along River Cherwell + Oxford colleges", note: "Punting available if weather is good (very Oxford experience)", dur: "1h 30m", cost: "\u00A30" },
-      { time: "3:30pm", icon: "\uD83C\uDFDB", name: "Ashmolean Museum (free)", note: "World's first university museum. Excellent collection", dur: "1h 30m", cost: "\u00A30" },
-      { time: "5:30pm", icon: "\uD83C\uDF7A", name: "Pint at The Turf Tavern", note: "Hidden medieval pub. Bill Clinton 'didn't inhale' here. Atmospheric", dur: "1h", cost: "\u00A38" },
-      { time: "7:00pm", icon: "\uD83C\uDF7D", name: "Dinner - Ashmolean Dining Room or Oxford Kitchen", note: "Ashmolean = rooftop views. Oxford Kitchen = modern British. Both excellent", dur: "1h 30m", cost: "\u00A360" },
+      { time: "8:30am", icon: "\uD83D\uDE82", name: "Train Oxford \u2192 Bath Spa", note: "~1hr 15", dur: "1h 15m", cost: "\u00A320" },
+      { time: "9:45am", icon: "\u2668", name: "Thermae Bath Spa", note: "Rooftop hot spring pool with city views (~\u00A340, 2hrs). Or walk Royal Crescent, The Circus, Pulteney Bridge at leisure", dur: "2h", cost: "\u00A340" },
+      { time: "12:00pm", icon: "\uD83C\uDF7D", name: "Lunch in Bath", note: "Sally Lunn's for Bath buns or a gastropub", dur: "45m", cost: "\u00A318" },
+      { time: "12:45pm", icon: "\uD83D\uDE82", name: "Train Bath \u2192 Bristol", note: "15 min", dur: "15m", cost: "\u00A35" },
+      { time: "1:00pm", icon: "\uD83C\uDF09", name: "Clifton Suspension Bridge", note: "Brunel's gorge-spanning masterpiece", dur: "45m", cost: "\u00A30" },
+      { time: "2:00pm", icon: "\uD83D\uDEA2", name: "Harbourside walk + SS Great Britain", note: "Brunel's ship", dur: "1h", cost: "\u00A320" },
+      { time: "3:00pm", icon: "\uD83C\uDFA8", name: "Stokes Croft", note: "Street art capital, Banksy's hometown", dur: "30m", cost: "\u00A30" },
+      { time: "3:30pm", icon: "\uD83C\uDF7A", name: "Cider at The Apple (boat bar on the river)", note: "Or cocktails at Hyde & Co speakeasy", dur: "1h 30m", cost: "\u00A315" },
+      { time: "5:30pm", icon: "\uD83D\uDE82", name: "Train Bristol \u2192 Oxford", note: "~1hr 30", dur: "1h 30m", cost: "\u00A320" },
+      { time: "7:00pm", icon: "\uD83C\uDF7D", name: "Dinner in Oxford", note: "The Rickety Press (gastropub) or Kazbar (tapas)", dur: "1h 30m", cost: "\u00A335" },
     ]
   },
   {
-    day: 13, date: "Tue 21 Apr", weekday: "Tuesday", location: "Liverpool (day trip)", locClass: "liver", lodging: "Rohan's",
+    day: 13, date: "Tue 21 Apr", weekday: "Tuesday", location: "Stonehenge + Salisbury", locClass: "oxford", lodging: "Dad's (Oxford)",
     activities: [
-      { time: "8:00am", icon: "\uD83D\uDE86", name: "Train Oxford > Birmingham New Street", note: "~1h. Drop bag at Rohan's", dur: "1h", cost: "\u00A315" },
-      { time: "9:30am", icon: "\uD83D\uDE86", name: "Train Birmingham > Liverpool", note: "~1h 45m", dur: "1h 45m", cost: "\u00A320" },
-      { time: "11:30am", icon: "\uD83C\uDFB5", name: "The Beatles Story - official museum", note: "Albert Dock. Definitive Beatles exhibition, audio guide included", dur: "2h", cost: "\u00A320" },
-      { time: "1:45pm", icon: "\uD83C\uDFB6", name: "Cavern Club", note: "Most famous music venue in the world. Live music most afternoons", dur: "45m", cost: "\u00A35" },
-      { time: "2:45pm", icon: "\uD83C\uDF54", name: "Lunch - Bold Street or Liverpool One", note: "Bold Street = independent restaurants, Liverpool One = waterfront complex", dur: "1h", cost: "\u00A320" },
-      { time: "4:00pm", icon: "\uD83C\uDFDB", name: "Albert Dock + Tate Liverpool (free)", note: "Largest collection of Grade I listed buildings in UK", dur: "1h 30m", cost: "\u00A30" },
-      { time: "5:45pm", icon: "\u2693", name: "Merseyside Maritime Museum (free)", note: "Titanic & Lusitania exhibitions are excellent", dur: "1h", cost: "\u00A30" },
-      { time: "7:00pm", icon: "\u26F4", name: "Ferry 'cross the Mersey", note: "Iconic. Liver Building views from the water. Best near sunset", dur: "30m", cost: "\u00A310" },
-      { time: "7:45pm", icon: "\uD83C\uDF7D", name: "Dinner - The Art School Restaurant", note: "Liverpool's finest. Michelin recommended. Book ahead", dur: "2h", cost: "\u00A375" },
-      { time: "10:00pm", icon: "\uD83D\uDE86", name: "Train Liverpool > Birmingham", note: "Back to Rohan's for the night", dur: "1h 45m", cost: "\u00A320" },
-      { time: "11:45pm", icon: "\uD83C\uDF7A", name: "Nightcap with Rohan", note: "One more Brum night - bonus hangout", dur: "", cost: "" },
+      { time: "8:00am", icon: "\uD83D\uDE82", name: "Train Oxford \u2192 Salisbury", note: "~1hr 20", dur: "1h 20m", cost: "\u00A318" },
+      { time: "9:30am", icon: "\u26EA", name: "Salisbury Cathedral", note: "Tallest spire in England, original Magna Carta copy", dur: "1h", cost: "\u00A310" },
+      { time: "11:00am", icon: "\uD83D\uDE8C", name: "Stonehenge Tour Bus from Salisbury", note: "30 min, ~\u00A318 return", dur: "30m", cost: "\u00A318" },
+      { time: "11:30am", icon: "\uD83E\uDEA8", name: "Stonehenge", note: "4,500 years old. Book timed entry: english-heritage.org.uk (~\u00A322)", dur: "1h 30m", cost: "\u00A322" },
+      { time: "1:30pm", icon: "\uD83D\uDE8C", name: "Bus back to Salisbury, lunch in town", note: "", dur: "1h 30m", cost: "\u00A315" },
+      { time: "3:00pm", icon: "\uD83D\uDE82", name: "Train back to Oxford", note: "", dur: "1h 20m", cost: "\u00A318" },
+      { time: "4:30pm", icon: "\uD83D\uDEB6", name: "Chill \u2014 walk along the river, explore Jericho", note: "Independent caf\u00E9s, bookshops", dur: "2h", cost: "" },
+      { time: "7:00pm", icon: "\uD83C\uDF7D", name: "Dinner somewhere new in Oxford", note: "", dur: "1h 30m", cost: "\u00A335" },
     ]
   },
   {
-    day: 14, date: "Wed 22 Apr", weekday: "Wednesday", location: "Last full day (flex)", locClass: "oxford", lodging: "Dad's (Oxford)",
+    day: 14, date: "Wed 22 Apr", weekday: "Wednesday", location: "Cardiff day trip", locClass: "cardiff", lodging: "Dad's (Oxford)",
     activities: [
-      { time: "Morning", icon: "\uD83D\uDE86", name: "Train Birmingham > Oxford", note: "~1h. Say bye to Rohan, head back to Dad's", dur: "1h", cost: "\u00A315" },
-      { time: "", icon: "\uD83D\uDD04", name: "FLEX DAY - last full day in England. Make it count", note: "Pick one below based on energy and what you're craving", dur: "", cost: "" },
-      { time: "", icon: "\u2B50", name: "Option A: Cotswolds (Recommended)", note: "30-45 min drive. Bourton-on-the-Water ('Venice of the Cotswolds'), Bibury (most photographed village in England), Stow-on-the-Wold. Quintessential English countryside. Best with a car - check if Dad can drive", dur: "Full day", cost: "\u00A330" },
-      { time: "", icon: "\uD83D\uDCA1", name: "Option B: Bath (1h 15m train from Oxford)", note: "UNESCO World Heritage city. Roman Baths, Royal Crescent, Thermae Bath Spa (rooftop hot spring pool). Stunning Georgian architecture", dur: "Full day", cost: "\u00A350" },
-      { time: "", icon: "\uD83D\uDCA1", name: "Option C: Blenheim Palace (20 min from Oxford)", note: "Churchill's birthplace. Massive Baroque palace + 2,000 acres of grounds. Easy half-day, leaves afternoon free", dur: "Half day", cost: "\u00A335" },
-      { time: "", icon: "\uD83D\uDCA1", name: "Option D: Chill Oxford day - punting, pubs, bookshops", note: "Blackwell's bookshop, covered market, river walk. Sometimes the best final day is unplanned", dur: "", cost: "" },
-      { time: "Evening", icon: "\uD83C\uDF7D", name: "Farewell England dinner with Dad", note: "Last supper on English soil. Somewhere memorable", dur: "2h", cost: "\u00A370" },
+      { time: "8:30am", icon: "\uD83D\uDE82", name: "Train Oxford \u2192 Cardiff Central", note: "~2hrs", dur: "2h", cost: "\u00A325" },
+      { time: "10:30am", icon: "\uD83C\uDFF0", name: "Cardiff Castle", note: "Roman fort, Norman keep, Victorian Gothic interiors. Right in the city centre", dur: "1h 30m", cost: "\u00A315" },
+      { time: "12:00pm", icon: "\uD83C\uDF33", name: "Bute Park", note: "Gorgeous green space behind the castle along the River Taff", dur: "45m", cost: "\u00A30" },
+      { time: "1:00pm", icon: "\uD83D\uDECD", name: "Lunch in the Victorian arcades", note: "Castle Arcade, High Street Arcade. Beautiful covered shopping lanes unique to Cardiff", dur: "1h", cost: "\u00A318" },
+      { time: "2:30pm", icon: "\uD83C\uDF0A", name: "Cardiff Bay", note: "Waterfront walk, Senedd (Welsh Parliament), Millennium Centre", dur: "1h 30m", cost: "\u00A30" },
+      { time: "4:30pm", icon: "\uD83C\uDFB5", name: "Womanby Street", note: "Cardiff's live music strip, indie bars, good for an afternoon pint", dur: "1h", cost: "\u00A312" },
+      { time: "6:00pm", icon: "\uD83C\uDF7D", name: "Early dinner in Cardiff or grab food for the train", note: "", dur: "1h", cost: "\u00A320" },
+      { time: "7:00pm", icon: "\uD83D\uDE82", name: "Train Cardiff \u2192 Oxford", note: "~2hrs", dur: "2h", cost: "\u00A325" },
+      { time: "9:00pm", icon: "\uD83C\uDFE8", name: "Back in Oxford", note: "", dur: "", cost: "" },
     ]
   },
-  // ===== PHASE 5: FLY HOME (Apr 23-26) =====
+  // ===== PHASE 5: DEPART + US (Apr 23-27) =====
   {
-    day: 15, date: "Thu 23 Apr", weekday: "Thursday", location: "Oxford > Maryland", locClass: "transit", lodging: "GCL/GMA",
+    day: 15, date: "Thu 23 Apr", weekday: "Thursday", location: "Depart UK \u2192 Maryland", locClass: "transit", lodging: "GCL/GMA",
     activities: [
-      { time: "Morning", icon: "\uD83E\uDDF3", name: "Say goodbye to Dad, head to airport", note: "Oxford > Heathrow is ~1h 15m by bus (The Airline) or train via Reading", dur: "1h 30m", cost: "\u00A325" },
-      { time: "TBD", icon: "\u2708", name: "Fly London > DC area", note: "NEED TO BOOK - direct LHR to IAD/DCA/BWI. ~8h flight", dur: "~8h", cost: "TBD" },
+      { time: "Morning", icon: "\uD83E\uDDF3", name: "Pack up, say goodbye to Dad", note: "Oxford > Heathrow is ~1h 15m by bus (The Airline) or train via Reading", dur: "1h 30m", cost: "\u00A325" },
+      { time: "TBD", icon: "\u2708", name: "Fly London \u2192 DC area", note: "NEED TO BOOK - direct LHR to IAD/DCA/BWI. ~8h flight", dur: "~8h", cost: "TBD" },
       { time: "Evening", icon: "\uD83C\uDFE0", name: "Arrive GCL/GMA - settle in", note: "", dur: "", cost: "" },
     ]
   },
@@ -454,9 +476,9 @@ const DAYS = [
     ]
   },
   {
-    day: 19, date: "Mon 27 Apr", weekday: "Monday", location: "Maryland > Miami", locClass: "transit", lodging: "Work hotel",
+    day: 19, date: "Mon 27 Apr", weekday: "Monday", location: "Maryland \u2192 Miami", locClass: "transit", lodging: "Work hotel",
     activities: [
-      { time: "TBD", icon: "\u2708", name: "Fly BWI > MIA", note: "Work trip. Travel + flight covered by Riverside", dur: "", cost: "Work" },
+      { time: "TBD", icon: "\u2708", name: "Fly BWI \u2192 MIA", note: "Work trip. Travel + flight covered by Riverside", dur: "", cost: "Work" },
       { time: "", icon: "\uD83D\uDCBC", name: "Miami work trip (Mon-Wed)", note: "Through Wed Apr 30. Flight home to LAX covered by work", dur: "", cost: "" },
     ]
   },
@@ -464,36 +486,32 @@ const DAYS = [
 
 const BOOKINGS = [
   // FLIGHTS & TRANSPORT
-  { id: "b1", cat: "Flights", item: "LAX > LHR - Virgin Atlantic (Apr 8)", day: "Day 0", urgency: "done", booked: true },
-  { id: "b2", cat: "Flights", item: "National Express LHR > Birmingham (Apr 9)", day: "Day 1", urgency: "done", booked: true },
-  { id: "b3", cat: "Flights", item: "London > DC area (Apr 23) - use BWI>LAX credit for this", day: "Day 15", urgency: "red", booked: false },
-  { id: "b30", cat: "Flights", item: "Cancel/rebook BWI > LAX (Apr 26) - apply credit to UK>DC flight", day: "Day 18", urgency: "red", booked: false },
-  { id: "b31", cat: "Flights", item: "Train tickets: Brum > Edinburgh return (Apr 14-16)", day: "Days 6-8", urgency: "red", booked: false },
+  { id: "b1", cat: "Flights & Transport", item: "LAX > LHR - Virgin Atlantic (Apr 8)", day: "Day 0", urgency: "done", booked: true },
+  { id: "b2", cat: "Flights & Transport", item: "National Express LHR > Birmingham (Apr 9)", day: "Day 1", urgency: "done", booked: true },
+  { id: "b3", cat: "Flights & Transport", item: "London > DC area (Apr 23) - use BWI>LAX credit for this", day: "Day 15", urgency: "red", booked: false },
+  { id: "b30", cat: "Flights & Transport", item: "Cancel/rebook BWI > LAX (Apr 26) - apply credit to UK>DC flight", day: "Day 18", urgency: "red", booked: false },
+  { id: "b35", cat: "Flights & Transport", item: "Car rental for Peak District + Cotswolds (Apr 15-16)", day: "Days 7-8", urgency: "red", booked: false },
 
   // FOOTBALL
   { id: "b8", cat: "Football", item: "Brighton @ Tottenham (Apr 18)", day: "Day 10", urgency: "done", booked: true },
+  { id: "b36", cat: "Football", item: "Aston Villa vs Bologna - Europa League QF (Apr 16)", day: "Day 8", urgency: "red", booked: false },
 
   // ATTRACTIONS (book ahead)
   { id: "b9", cat: "Attractions", item: "Cadbury World, Birmingham (if doing it)", day: "Days 2-4", urgency: "orange", booked: false },
   { id: "b11", cat: "Attractions", item: "Old Trafford Stadium Tour, Manchester", day: "Day 5", urgency: "orange", booked: false },
-  { id: "b32", cat: "Attractions", item: "Edinburgh Castle", day: "Day 6", urgency: "orange", booked: false },
   { id: "b12", cat: "Attractions", item: "Tower of London", day: "Day 9", urgency: "orange", booked: false },
-  { id: "b13", cat: "Attractions", item: "London Eye", day: "Day 9", urgency: "orange", booked: false },
   { id: "b14", cat: "Attractions", item: "Westminster Abbey", day: "Day 10", urgency: "orange", booked: false },
-  { id: "b15", cat: "Attractions", item: "Christ Church College, Oxford", day: "Day 12", urgency: "green", booked: false },
+  { id: "b15", cat: "Attractions", item: "Christ Church College, Oxford", day: "Day 11", urgency: "green", booked: false },
+  { id: "b37", cat: "Attractions", item: "Thermae Bath Spa, Bath", day: "Day 12", urgency: "orange", booked: false },
+  { id: "b38", cat: "Attractions", item: "Stonehenge timed entry (english-heritage.org.uk)", day: "Day 13", urgency: "orange", booked: false },
+  { id: "b39", cat: "Attractions", item: "Cardiff Castle", day: "Day 14", urgency: "green", booked: false },
 
   // RESTAURANTS (book ahead)
-  { id: "b19", cat: "Restaurants", item: "Carters of Moseley, Birmingham (2 Michelin stars)", day: "Day 8", urgency: "red", booked: false },
-  { id: "b20", cat: "Restaurants", item: "The Art School Restaurant, Liverpool", day: "Day 13", urgency: "orange", booked: false },
-  { id: "b33", cat: "Restaurants", item: "The Witchery by the Castle, Edinburgh", day: "Day 6", urgency: "orange", booked: false },
   { id: "b21", cat: "Restaurants", item: "Dishoom Covent Garden", day: "Day 10", urgency: "orange", booked: false },
+  { id: "b40", cat: "Restaurants", item: "Ronnie Scott's Jazz Club, Soho (if going)", day: "Day 9", urgency: "orange", booked: false },
 
   // LODGING
-  { id: "b34", cat: "Lodging", item: "Edinburgh hotel - 2 nights (Tue Apr 14 - Thu Apr 16)", day: "Days 6-7", urgency: "red", booked: false },
-  { id: "b24", cat: "Lodging", item: "Westin London City (Fri Apr 17 - Sun Apr 19)", day: "Days 9-11", urgency: "orange", booked: false },
-
-  // SHOWS
-  { id: "b25", cat: "Shows", item: "West End show (Les Mis / Hamilton / Phantom)", day: "Day 11", urgency: "orange", booked: false },
+  { id: "b24", cat: "Lodging", item: "Westin London City (Fri Apr 17 - Sat Apr 18)", day: "Days 9-10", urgency: "orange", booked: false },
 ];
 
 // Load saved booking state
@@ -604,7 +622,7 @@ const PACKING = [
     { id: "p5", name: "Hoodie / pullover (1)", note: "Everyday warmth layer" },
     { id: "p6", name: "Light sweater or fleece (1)", note: "For layering under jacket" },
     { id: "p7", name: "Underwear (7-8)", note: "Wash mid-trip" },
-    { id: "p8", name: "Socks (7-8 pairs)", note: "Include 1 pair hiking socks for Arthur's Seat" },
+    { id: "p8", name: "Socks (7-8 pairs)", note: "Include 1 pair hiking socks for Mam Tor / Peak District" },
     { id: "p9", name: "Sleepwear", note: "" },
   ]},
   { cat: "Clothes - Occasion", items: [
@@ -615,7 +633,7 @@ const PACKING = [
   ]},
   { cat: "Outerwear & Shoes", items: [
     { id: "p14", name: "Waterproof jacket / rain shell", note: "NON-NEGOTIABLE. April in the UK = rain. Get one with a hood" },
-    { id: "p15", name: "Light packable down or puffer", note: "Edinburgh mornings and Arthur's Seat will be cold. Layers > bulk" },
+    { id: "p15", name: "Light packable down or puffer", note: "Peak District summit will be cold and windy. Layers > bulk" },
     { id: "p16", name: "Walking shoes / trainers", note: "You'll walk 10-15 miles/day some days. Comfort > style. Wear these on the plane" },
     { id: "p17", name: "Dress shoes", note: "Wedding + Michelin dinners. Compact pair" },
     { id: "p18", name: "Flip flops / slides", note: "For Rohan's house, hotels, Miami" },
@@ -626,7 +644,7 @@ const PACKING = [
     { id: "p21", name: "UK power adapter (Type G - 3 prong)", note: "BUY BEFORE YOU GO or at Heathrow. US plugs don't fit" },
     { id: "p22", name: "Portable battery pack", note: "Long days out, lots of Google Maps + photos" },
     { id: "p23", name: "Earbuds / headphones", note: "Flights, trains, museum audio guides" },
-    { id: "p24", name: "Camera (optional)", note: "Phone is fine. Edinburgh and Cotswolds are the most photogenic" },
+    { id: "p24", name: "Camera (optional)", note: "Phone is fine. Peak District, Cotswolds, and Stonehenge are the most photogenic" },
   ]},
   { cat: "Travel Essentials", items: [
     { id: "p25", name: "Passport", note: "CHECK EXPIRY. UK requires 6 months validity" },
@@ -646,10 +664,10 @@ const PACKING = [
   ]},
   { cat: "Documents & Apps", items: [
     { id: "p37", name: "Boarding passes (digital or print)", note: "Virgin Atlantic Apr 8. Download in advance" },
-    { id: "p38", name: "Hotel confirmations", note: "Edinburgh hotel, Westin London City" },
+    { id: "p38", name: "Hotel confirmations", note: "Westin London City" },
     { id: "p39", name: "Spurs ticket", note: "Brighton @ Tottenham Apr 18. Screenshot or download to phone" },
     { id: "p40", name: "Trainline app", note: "Best app for UK train tickets. Book in advance = much cheaper" },
-    { id: "p41", name: "Google Maps - download offline maps", note: "Download: Birmingham, Edinburgh, London, Oxford, Cotswolds" },
+    { id: "p41", name: "Google Maps - download offline maps", note: "Download: Birmingham, Peak District, Cotswolds, London, Oxford, Bath, Bristol, Cardiff" },
     { id: "p42", name: "Citymapper app", note: "Best for London public transport navigation" },
     { id: "p43", name: "Uber / Bolt app", note: "Both work in UK cities. Bolt is often cheaper" },
     { id: "p44", name: "International phone plan / eSIM", note: "Check if your carrier covers UK. If not: Airalo eSIM or buy a UK SIM at Heathrow" },
